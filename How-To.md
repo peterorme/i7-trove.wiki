@@ -7,9 +7,9 @@
 
 ## Commit and push? Fork? Branch? Pull Requests?
 
-Since the wiki is a git repo I *assume* you can do all sorts of things like forking and making pull requests, but that seems overkill except for really major changes. 
+The wiki *is* a git repo, but github does not seem to support doing pull requests for wiki changes. You can branch, but I *think* you can only see the master branch in the wiki UI. Anyway, pull requests seem a bit overkill. 
 
-### Using folders and special pages 
+## Using folders and special pages 
 
 * Please don't use folders in the wik. It kind of works, but if there are conflicting pages (with the same file name but in differnt folders) you can't get to one of them, as the wiki UI flattens the view. 
 * The side bar is a spacial page called `_Sidebar.md`. It shows everywhere. 
