@@ -1,8 +1,8 @@
 This is the sidebar. 
 
-# Heading A
+# Starting Points
 
-* bullet 1
+* [Home](/)
 * bullet 2
 * bullet 3
 * bullet 4
