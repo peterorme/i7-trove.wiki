@@ -3,7 +3,7 @@ This is the sidebar.
 # Starting Points
 
 * [Home](Home)
-* bullet 2
+* [How To](How-To)
 * bullet 3
 * bullet 4
 
