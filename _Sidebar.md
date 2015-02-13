@@ -6,5 +6,5 @@
 
 # testing links
 
-* [[double bracket]]
+* [[double brackets]]
 * [single bracket]
