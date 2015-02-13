@@ -24,11 +24,24 @@ This is experimental. But the Categories.md page is definitely going to be autom
 
 According to [this SO post](http://stackoverflow.com/q/4823468/350651) this might work. Does it? 
 
+Option 1: this thing
+
+	[//]: # (This may be the most platform independent comment)
+
+Below is that line again.
+
 [//]: # (This may be the most platform independent comment)
 
+Option 2: xml comments
+
+	<!-- What about this? Do you see this in github wiki? -->
+
+Below is that line again. 
 <!-- What about this? Do you see this in github wiki? -->
 
+It seems that both versions does indeed work, and both get completely removed in the html.
 
 ### Categories 
 
-~category:About 
+~ category:About [[Categories#About]]
+
