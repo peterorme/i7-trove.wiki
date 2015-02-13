@@ -1,15 +1,10 @@
-This is the sidebar. 
-
 # Starting Points
 
 * [Home](Home)
 * [How To](How-To)
-* bullet 3
-* bullet 4
+* [Categories](Categories)
 
-# heading B
+# testing links
 
-* bullet 1
-* bullet 2
-* bullet 3
-* bullet 4
+* [[double bracket]]
+* [single bracket]
