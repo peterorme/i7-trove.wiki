@@ -1,4 +1,4 @@
-You can male a link within [[double brackets]], like this:
+You can make a link within [[double brackets]], like this:
 
     [[double brackets]]
 
