@@ -16,3 +16,19 @@ The wiki *is* a git repo, but github does not seem to support doing pull request
 * The side bar is a special page called `_Sidebar.md`. It shows everywhere. 
 * The footer is a special page called `_Footer.md`. It also shows everywhere. 
 
+## Using Categories (experimental)
+
+This is experimental. But the Categories.md page is definitely going to be automatically generated. 
+
+## Using comments in Markdown (experimental)
+
+According to [this SO post](http://stackoverflow.com/q/4823468/350651) this might work. Does it? 
+
+[//]: # (This may be the most platform independent comment)
+
+<!-- What about this? Do you see this in github wiki? -->
+
+
+### Categories 
+
+~category:About 
