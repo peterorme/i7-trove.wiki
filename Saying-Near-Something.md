@@ -31,7 +31,8 @@ Defining an action that makes a sound emanate near a specific thing or in a spec
 
 ~ category: Defining Actions 
 ~ category: Actions at a distance
+~ category: Short examples
+* [category:All Examples](Categories#All Examples)
 
- 
 
 

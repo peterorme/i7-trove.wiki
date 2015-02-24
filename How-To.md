@@ -43,5 +43,7 @@ It seems that both versions does indeed work, and both get completely removed in
 
 ### Categories 
 
-~ category:About [[Categories#About]]
+* [category:About](Categories#About)
+
+
 
